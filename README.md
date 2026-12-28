@@ -268,3 +268,5 @@ These are what the test suite protects; see `DIRECTION.md §8`.
 
 MIT, see `LICENSE`. Third-party notices and trademark note in
 `THIRD_PARTY.md`. Security reports: `SECURITY.md`.
+
+Built by [Parsec](https://parseclab.ai) (Dasein Labs) · [Surya Ganesh](https://subygan.com/about/)
